@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Nelbet Agrovet</title>
+  <meta name="description" content="This page could not be found. Go to the Nelbet Agrovet home page, shop, or contact page.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0e3b21">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Nelbet Agrovet, home">
+        <img src="/favicon.svg" alt="" width="36" height="36">
+        <span>Nelbet Agrovet</span>
+      </a>
+
+      <nav class="nav" aria-label="Main">
+        <a href="/shop/">Shop</a>
+        <a href="/ask/">Ask a question</a>
+        <a href="/visit/">Visit us</a>
+      </nav>
+
+      <button class="cart-btn" type="button" id="open-cart" aria-haspopup="dialog" aria-controls="cart">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 4h2l2.4 10.2a1 1 0 0 0 1 .8h8.7a1 1 0 0 0 1-.8L20 8H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19" r="1.5" fill="currentColor"/><circle cx="17" cy="19" r="1.5" fill="currentColor"/></svg>
+        <span class="cart-label">My order</span>
+        <span class="cart-count" id="cart-count" aria-live="polite" aria-label="0 items in your order">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="notfound" aria-labelledby="nf-title">
+      <div class="wrap">
+        <p class="nf-code" aria-hidden="true">404</p>
+        <h1 id="nf-title" class="page-title">That page is not here</h1>
+        <p>The link may be old or mistyped. Try one of these instead:</p>
+        <ul class="nf-links">
+          <li><a class="btn btn-solid" href="/">Go to the home page</a></li>
+          <li><a class="btn btn-quiet" href="/shop/">Shop and order</a></li>
+          <li><a class="btn btn-quiet" href="/ask/">Ask a question</a></li>
+          <li><a class="btn btn-quiet" href="/visit/">Visit us in Sori</a></li>
+        </ul>
+        <p class="fine">Or call us on <a href="tel:+254725536153">0725 536 153</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div>
+        <p class="footer-brand">Nelbet Agrovet</p>
+        <p class="footer-tag">Healthy farms, prosperous farmers.</p>
+        <p class="footer-contact"><a href="tel:+254725536153">0725 536 153</a><br><a href="mailto:e.nelbet@gmail.com">e.nelbet@gmail.com</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/shop/">Shop and order</a>
+        <a href="/ask/">Ask a question</a>
+        <a href="/visit/">Visit us</a>
+      </nav>
+      <p class="footer-copy">&copy; <span id="year">2026</span> Nelbet Agrovet, Sori, Migori County.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-wa data-msg="Hello Nelbet Agrovet, I would like some help." href="/ask/" aria-label="Chat with Nelbet Agrovet on WhatsApp">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4h0A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 8.5h7M8.5 11.5h4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <span>Ask on WhatsApp</span>
+  </a>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+    <div class="cart-head">
+      <h2 id="cart-title">My order</h2>
+      <button type="button" class="icon-btn" id="close-cart" aria-label="Close my order">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="cart-body">
+      <div id="cart-empty" class="cart-empty">
+        <p>Your order is empty.</p>
+        <p>Add products from the shop, then come back here to send it.</p>
+        <button type="button" class="btn btn-solid" id="browse-btn">Browse products</button>
+      </div>
+
+      <div id="cart-filled" hidden>
+        <ul class="cart-items" id="cart-items"></ul>
+        <p class="cart-total" id="cart-total"></p>
+
+        <form id="order-form" novalidate>
+          <div class="field">
+            <label for="o-name">Your name</label>
+            <input id="o-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="o-phone">Your phone number</label>
+            <input id="o-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="07XX XXX XXX">
+          </div>
+
+          <fieldset class="field fulfil">
+            <legend>How will you get it?</legend>
+            <label class="radio"><input type="radio" name="fulfil" value="I will collect from the shop in Sori" checked> I will collect from the shop in Sori</label>
+            <label class="radio"><input type="radio" name="fulfil" value="Please arrange delivery"> Please arrange delivery</label>
+          </fieldset>
+
+          <div class="field" id="area-field" hidden>
+            <label for="o-area">Where should we deliver?</label>
+            <input id="o-area" name="area" type="text" placeholder="Village, area or landmark">
+            <p class="fine">We will confirm if we can deliver there, and any delivery cost.</p>
+          </div>
+
+          <div class="field">
+            <label for="o-notes">Notes <span class="opt">(optional)</span></label>
+            <textarea id="o-notes" name="notes" rows="2" placeholder="Brand, size, or anything we should know"></textarea>
+          </div>
+
+          <p class="error" id="order-error" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn-solid btn-block" id="send-wa">Send order on WhatsApp</button>
+          <button type="button" class="btn btn-quiet btn-block" id="send-email">Send by email instead</button>
+          <button type="button" class="link-btn" id="clear-cart">Clear my order</button>
+          <p class="fine">Nothing is paid online. We confirm stock and price with you first.</p>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <script src="/products.js" defer></script>
+  <script src="/script.js" defer></script>
+</body>
+</html>
