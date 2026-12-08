@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+<<<<<<< HEAD
     <loc>https://yourdomain.co.ke/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
@@ -14,6 +15,21 @@
   </url>
   <url>
     <loc>https://yourdomain.co.ke/visit/</loc>
+=======
+    <loc>__SITE_URL__/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>__SITE_URL__/shop/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>__SITE_URL__/ask/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>__SITE_URL__/visit/</loc>
+>>>>>>> b7583d5ad611d4707afeabcb1b5e62a12575dc41
     <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>

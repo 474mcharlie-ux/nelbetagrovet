@@ -6,10 +6,17 @@ Nothing is paid online. Prices are confirmed by the shop on WhatsApp, phone or i
 
 ## Pages
 
+<<<<<<< HEAD
 - [Home](https://yourdomain.co.ke/): Overview of the shop and the product categories.
 - [Shop and order](https://yourdomain.co.ke/shop/): The product list by category, with an order builder that sends the order to the shop on WhatsApp or email.
 - [Ask a question](https://yourdomain.co.ke/ask/): Send a farm question about feed, dewormers, fertilizer or animal health to the team on WhatsApp.
 - [Visit us](https://yourdomain.co.ke/visit/): Location in Sori town, phone numbers, email and a Google Maps link.
+=======
+- [Home](__SITE_URL__/): Overview of the shop and the product categories.
+- [Shop and order](__SITE_URL__/shop/): The product list by category, with an order builder that sends the order to the shop on WhatsApp or email.
+- [Ask a question](__SITE_URL__/ask/): Send a farm question about feed, dewormers, fertilizer or animal health to the team on WhatsApp.
+- [Visit us](__SITE_URL__/visit/): Location in Sori town, phone numbers, email and a Google Maps link.
+>>>>>>> b7583d5ad611d4707afeabcb1b5e62a12575dc41
 
 ## Product categories
 

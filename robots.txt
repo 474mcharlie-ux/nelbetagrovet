@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+<<<<<<< HEAD
 Sitemap: https://yourdomain.co.ke/sitemap.xml
+=======
+Sitemap: __SITE_URL__/sitemap.xml
+>>>>>>> b7583d5ad611d4707afeabcb1b5e62a12575dc41
