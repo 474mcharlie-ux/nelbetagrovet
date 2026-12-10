@@ -36,6 +36,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
 
+  <!-- Owner adjustments: keep the logo straight and set the opening headline to size 12.
+       These sit after style.css so they win. -->
+  <style>
+    .hero-logo,
+    .hero-logo img {
+      transform: none !important;
+      rotate: none !important;
+    }
+    #home-title {
+      font-size: 50px !important;
+    }
+  </style>
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -60,6 +73,9 @@
       ],
       "telephone": "+254725536153",
       "email": "e.nelbet@gmail.com",
+      "sameAs": [
+        "https://www.facebook.com/share/1dnHPqyU97/"
+      ],
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Sori",
@@ -197,7 +213,7 @@
             <a class="btn btn-lime" href="/shop/">Shop and order</a>
             <a class="btn btn-outline-light" data-wa data-msg="Hello Nelbet Agrovet, I have a question about my farm." href="/ask/">Ask on WhatsApp</a>
           </div>
-          <p class="hero-where">Find us in Sori town, Migori County.<br>Call <a href="tel:+254725536153">0725 536 153</a></p>
+          <p class="hero-where">Find us in Sori town, Migori County.<br>Call <a href="tel:+254725536153">0725 536 153</a> or <a href="tel:+254116314306">0116 314 306</a></p>
         </div>
 
         <figure class="hero-logo">
@@ -232,7 +248,7 @@
     <section class="visit" aria-labelledby="home-visit-title">
       <div class="wrap visit-grid">
         <figure class="shop-photo">
-          <img src="/assets/shop-front.jpg" width="405" height="326" loading="lazy" decoding="async" alt="The Nelbet Agrovet shop front in Sori town, with feed bags stacked outside and a painted maize mural on the wall.">
+          <img src="/assets/agrovet.jpeg" width="405" height="326" loading="lazy" decoding="async" alt="The Nelbet Agrovet shop front in Sori town, with feed bags stacked outside and a painted maize mural on the wall.">
         </figure>
         <div class="visit-copy">
           <h2 id="home-visit-title">Visit the shop in Sori</h2>
@@ -258,7 +274,8 @@
       <div>
         <p class="footer-brand">Nelbet Agrovet</p>
         <p class="footer-tag">Healthy farms, prosperous farmers.</p>
-        <p class="footer-contact"><a href="tel:+254725536153">0725 536 153</a><br><a href="mailto:e.nelbet@gmail.com">e.nelbet@gmail.com</a></p>
+        <p class="footer-contact"><a href="tel:+254725536153">0725 536 153</a><br><a href="tel:+254116314306">0116 314 306</a><br><a href="mailto:e.nelbet@gmail.com">e.nelbet@gmail.com</a></p>
+        <p class="footer-social"><a href="https://www.facebook.com/share/1dnHPqyU97/" target="_blank" rel="noopener noreferrer" aria-label="Nelbet Agrovet on Facebook (opens in a new tab)">Facebook</a></p>
       </div>
       <nav aria-label="Footer">
         <a href="/">Home</a>
